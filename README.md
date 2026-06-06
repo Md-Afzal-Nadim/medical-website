@@ -1,6 +1,10 @@
 # Medical Appointment Booking Website
 
-A modern and fully responsive medical website built using HTML, CSS, and JavaScript.
+A freelance healthcare website developed for a medical clinic to help patients explore services and book appointments directly through WhatsApp.
+
+## 🚀 Project Overview
+
+This is a client-based freelance project designed and developed to provide an easy online presence for a healthcare provider.
 
 ## Features
 
@@ -20,6 +24,11 @@ A modern and fully responsive medical website built using HTML, CSS, and JavaScr
 - CSS3
 - JavaScript
 - WhatsApp API
+- Vercel Deployment
+
+## 💼 Freelance Project
+
+Developed as a freelance project for a healthcare client. The website was customized according to the client's requirements and optimized for mobile and desktop users.
 
 ## Screenshots
 
