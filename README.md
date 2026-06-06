@@ -30,7 +30,7 @@ A modern and fully responsive medical website built using HTML, CSS, and JavaScr
 
 ## Live Demo
 
-Add your deployed website link here.
+https://medical-website-murex-mu.vercel.app/
 
 ## Installation
 
